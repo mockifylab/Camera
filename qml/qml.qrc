@@ -1,0 +1,20 @@
+<RCC>
+    <qresource prefix="/qml">
+        <file>main.qml</file>
+        <file>Theme.qml</file>
+
+        <file>components/VectorIcon.qml</file>
+        <file>components/Sidebar.qml</file>
+        <file>components/TopToolbar.qml</file>
+        <file>components/ViewfinderCanvas.qml</file>
+        <file>components/FloatingCaptureDock.qml</file>
+        <file>components/FilterStrip.qml</file>
+        <file>components/LibraryGridView.qml</file>
+        <file>components/MediaLightbox.qml</file>
+        <file>components/SettingsDialog.qml</file>
+
+        <file>assets/viewfinder.jpg</file>
+        <file>assets/shutter.wav</file>
+        <file>assets/app-icon.svg</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,18 @@
+#!/usr/bin/make -f
+# CuteCamera Debian packaging rules.
+# The upstream build system is CMake, so everything is delegated to dh(1).
+
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+export DEB_CXXFLAGS_MAINT_APPEND = -O2
+
+%:
+	dh $@
+
+override_dh_auto_configure:
+	dh_auto_configure -- \
+		-DCMAKE_BUILD_TYPE=Release \
+		-DCUTECAMERA_X11=ON
+
+override_dh_auto_test:
+	# The unit-less UI smoke test needs a display; run it manually with
+	# xvfb-run rather than during a package build.

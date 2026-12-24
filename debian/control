@@ -1,0 +1,43 @@
+Source: cutefish-camera
+Section: graphics
+Priority: optional
+Maintainer: CuteCamera Team <team@cutefishos.com>
+Build-Depends:
+ debhelper (>= 13~),
+ cmake,
+ pkg-config,
+ qtbase5-dev,
+ qtdeclarative5-dev,
+ qtquickcontrols2-5-dev,
+ qtmultimedia5-dev,
+ libqt5svg5-dev,
+ libqt5x11extras5-dev,
+ libxcb1-dev
+Standards-Version: 4.6.2
+Homepage: https://github.com/mockifylab/Camera
+Rules-Requires-Root: no
+
+Package: cutefish-camera
+Architecture: any
+Depends:
+ ${shlibs:Depends},
+ ${misc:Depends}
+Recommends:
+ gstreamer1.0-plugins-good,
+ gstreamer1.0-plugins-bad,
+ gstreamer1.0-libav
+Description: Camera and media capture app for Cutefish OS
+  CuteCamera is a native Qt 5 / QML camera application built for the Cutefish
+  desktop. It captures photos, video, portrait shots with simulated depth of
+  field, and stitched panoramas straight from any V4L2 webcam.
+  .
+  Highlights:
+   * Frameless Cutefish-styled window with KWin client-side shadow, rounded
+     corners, drag and edge resize.
+   * Follows the system dark/light appearance over DBus (org.cutefish.Settings)
+     and exposes a manual override in Settings.
+   * Live filter strip (Normal, Warm, Cool, Vivid, Noir), digital zoom,
+     mirror and a 3/5/10 second self-timer.
+   * Built-in library with favourites, trash and a full-size media viewer.
+   * Falls back to a bundled demo scene when no capture device is present, so
+     the UI is fully explorable on headless CI runners.

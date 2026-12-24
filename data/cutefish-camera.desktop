@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Camera
+GenericName=Camera
+Comment=Take photos and record video with your webcam
+Exec=cutefish-camera %U
+Icon=cutefish-camera
+Terminal=false
+Categories=AudioVideo;Video;Graphics;Qt;
+Keywords=camera;webcam;photo;video;capture;snapshot;
+StartupNotify=true
+StartupWMClass=cutefish-camera
+X-CutefishOS-Authority=desktop

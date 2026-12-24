@@ -1,0 +1,12 @@
+cutefish-camera (1.0.0-1) jammy; urgency=medium
+
+  * Initial release of CuteCamera for Cutefish OS.
+  * Frameless Qt Quick window with KWin _KDE_NET_WM_SHADOW integration,
+    14 px rounded corners, drag and edge resize.
+  * V4L2 / QtMultimedia capture: photo, video, portrait bokeh and panorama
+    stitching, with a bundled demo scene when no device is present.
+  * Dark and light themes that follow org.cutefish.Settings over DBus, plus a
+    manual override stored in ~/.config/cutefishos/cutefish-camera.conf.
+  * Library with favourites, trash, thumbnails and a full-size media viewer.
+
+ -- CuteCamera Team <team@cutefishos.com>  Thu, 24 Dec 2026 16:00:00 +0000

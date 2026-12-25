@@ -5,9 +5,73 @@ C++17 and Qt 5.15 / QML. It targets X11 + KWin and reproduces the Cutefish
 window look: frameless, 14 px rounded corners, client-side shadow, drag-to-move
 and edge resize.
 
-![CuteCamera in dark mode](docs/shot-dark.png)
+![CuteCamera in dark and light mode](docs/screenshots/hero.png)
 
-![CuteCamera in light mode](docs/shot-light.png)
+---
+
+## Gallery
+
+All of these are real captures of the built binary (Xvfb screen grabs and the
+`--screenshot=` flag), not mock-ups.
+
+<table>
+  <tr>
+    <td><img src="docs/screenshots/01-dark-photo.png" width="420" alt="Photo mode, dark"></td>
+    <td><img src="docs/screenshots/02-light-photo.png" width="420" alt="Photo mode, light"></td>
+  </tr>
+  <tr>
+    <th>Photo mode - dark</th>
+    <th>Photo mode - light</th>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/03-dark-library.png" width="420" alt="Library, dark"></td>
+    <td><img src="docs/screenshots/12-dark-settings.png" width="420" alt="Settings, dark"></td>
+  </tr>
+  <tr>
+    <th>Library - dark</th>
+    <th>Settings (theme override, save path, format)</th>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/05-dark-portrait.png" width="420" alt="Portrait bokeh"></td>
+    <td><img src="docs/screenshots/06-dark-panorama.png" width="420" alt="Panorama mode"></td>
+  </tr>
+  <tr>
+    <th>Portrait - simulated depth of field</th>
+    <th>Panorama - guided capture</th>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/08-dark-filter-warm.png" width="420" alt="Warm filter"></td>
+    <td><img src="docs/screenshots/09-dark-filter-noir.png" width="420" alt="Noir filter"></td>
+  </tr>
+  <tr>
+    <th>Filter strip - Warm</th>
+    <th>Filter strip - Noir</th>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/13-dark-recording.png" width="420" alt="Recording"></td>
+    <td><img src="docs/screenshots/14-dark-lightbox.png" width="420" alt="Media viewer"></td>
+  </tr>
+  <tr>
+    <th>Video mode - REC 00:02</th>
+    <th>Media viewer</th>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/11-dark-countdown.png" width="420" alt="Self timer"></td>
+    <td><img src="docs/screenshots/10-dark-zoom-2x.png" width="420" alt="2x digital zoom"></td>
+  </tr>
+  <tr>
+    <th>3 second self-timer</th>
+    <th>2x digital zoom</th>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/04-light-library.png" width="420" alt="Library, light"></td>
+    <td><img src="docs/screenshots/15-light-settings.png" width="420" alt="Settings, light"></td>
+  </tr>
+  <tr>
+    <th>Library - light</th>
+    <th>Settings - light</th>
+  </tr>
+</table>
 
 ---
 

@@ -58,6 +58,12 @@ Item {
         row = (row + delta + count) % count
         loadRow()
     }
+    // Only hand a file to the media backend if it really is a container it can
+    // decode. A clip recorded without a capture device is stored as a poster
+    // JPEG, and feeding that to QMediaPlayer spins up an audio backend that
+    // can only fail.
+    readonly property var videoExt: /(\.mp4|\.webm|\.mov|\.m4v|\.mkv|\.avi|\.3gp)$/i
+
     function loadRow() {
         currentId   = db.idFor(row)
         currentPath = db.pathFor(row)
@@ -65,8 +71,8 @@ Item {
         currentName  = info.name
         currentMeta  = info.meta
         currentFav   = info.favorite
-        currentVideo = info.isVideo
-        if (info.isVideo && info.path.length > 0)
+        currentVideo = info.isVideo && videoExt.test(info.path)
+        if (currentVideo && info.path.length > 0)
             player.source = "file://" + info.path
         else
             player.source = ""
